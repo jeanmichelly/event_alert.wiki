@@ -40,7 +40,7 @@ Ce tutoriel suppose que :
 9.	Cliquer sur « Import » et « choisir un fichier »
 10.	Sélectionner le fichier se situant dans le projet téléchargé sur Github :  event_alert/bdd/event_alert_empty.sql
     Importe le modèle de données (Entités, attributs,..)
-10.	Taper dans l’invite de commande : sails lift 
+11.	Taper dans l’invite de commande : sails lift 
     Lance le projet accessible à l’adresse localhost :1337
       a.	Si des modules ne sont pas correctement installés alors taper dans l’inviter de commande : npm install <nom_module>
             Sur Windows, si cela ne marche toujours pas il faut alors : 
