@@ -26,14 +26,14 @@ Ce tutoriel suppose que :
 - Vous avez réalisé un fork du projet.
 
 ``` linux
-1.	Télécharger et installer Node.JS (source : [1])
+1.	Télécharger et installer [Node.JS](https://nodejs.org/en/)
 2.	Installer Sails.JS
-a.	Dans l’invite de commande, aller à la racine du projet avec la commande « cd »
-b.	Taper dans l’invite de commande : <sudo> npm –g install sails 
+      a.	Dans l’invite de commande, aller à la racine du projet avec la commande « cd »
+      b.	Taper dans l’invite de commande : <sudo> npm –g install sails 
 3.	Taper dans l'invite de commande : npm install 
-Installe tous les modules cités dans le fichier package.json -> « dependencies » qui se trouve à la racine du projet.
-Pour ma part j’ai utilisé l’interface de Wampserver pour manipuler ma base de données : 
-Télécharger et installer Wampserver (source : [2])
+        Installe tous les modules cités dans le fichier package.json -> « dependencies » qui se trouve à la racine du projet.
+        Pour ma part j’ai utilisé l’interface de Wampserver pour manipuler ma base de données : 
+        Télécharger et installer [Wampserver](http://www.wampserver.com/)
 4.	Ouvrir phpmyadmin
 5.	Cliquer sur « New »
 6.	Dans « database name » taper « event_alert »
@@ -43,10 +43,10 @@ Télécharger et installer Wampserver (source : [2])
 Importe le modèle de données (Entités, attributs,..)
 10.	Taper dans l’invite de commande : sails lift 
 Lance le projet accessible à l’adresse localhost :1337
-a.	Si des modules ne sont pas correctement installés alors taper dans l’inviter de commande : npm install <nom_module>
+      a.	Si des modules ne sont pas correctement installés alors taper dans l’inviter de commande : npm install <nom_module>
 Sur Windows, si cela ne marche toujours pas il faut alors : 
-i.	Installer le kit de développement .NET Framework 2.0 SDK
-ii.	Installer Microsoft Visual Studio 2005
-iii.	Ajouter l’emplacement du composant au chemin d’accès système, s’il est installé ailleurs.
-iv.	Retour à l’étape 12.
+              i.	Installer le kit de développement .NET Framework 2.0 SDK
+             ii.	Installer Microsoft Visual Studio 2005
+            iii.	Ajouter l’emplacement du composant au chemin d’accès système, s’il est installé ailleurs.
+             iv.	Retour à l’étape 12.
 ``` 
