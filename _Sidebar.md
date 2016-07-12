@@ -1,1 +1,1 @@
-- [Accueil](https://github.com/jeanmichelly/EventAlert/wiki)
+- [Accueil](https://github.com/jeanmichelly/event_alert/wiki)
