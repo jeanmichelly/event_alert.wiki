@@ -11,7 +11,7 @@ EventAlert est une application web de reporting. L’objectif est de centraliser
 ### Contexte du projet
 Lors de grandes manifestations, marathons, concerts, matchs, etc.., les organisateurs ont souvent des problèmes qui se passent lors de leurs événements sans forcément le savoir. Les participants n’ont pas toujours la possibilité de donner leurs avis ou d’alerter un incident.
 
-## II. Guide d'utilisation
+## II. Guide d'installation
 Vous souhaitez cloner le projet, l'installer et y apporter toutes les modifications que vous désirez, suivez attentivement les instructions contenues dans ce guide pour effectuer l’installation de EventAlert dans les meilleures conditions.
 
 Avant de commencer, rassurez vous d'avoir cloner ce repository. Si ce n'est pas encore fait, executez la commande suivante dans le Terminal
