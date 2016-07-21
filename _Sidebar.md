@@ -1,3 +1,4 @@
 - [Accueil](https://github.com/jeanmichelly/event_alert/wiki)
 - [Guide d'utilisation](https://github.com/jeanmichelly/MealSquare/wiki#iii-guide-dutilisation)
  - [L'accueil](https://github.com/jeanmichelly/event_alert/wiki/L'accueil)
+ - [Organisateur](https://github.com/jeanmichelly/event_alert/wiki/Organisateur)
