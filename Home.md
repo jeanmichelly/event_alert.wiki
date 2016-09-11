@@ -49,3 +49,16 @@ Ce tutoriel suppose que :
             iii.	Ajouter l’emplacement du composant au chemin d’accès système, s’il est installé ailleurs.
              iv.	Retour à l’étape 12.
 ``` 
+
+## III. Guide d'utilisation
+
+Ce petit guide va vous permettre de vous
+familiariser avec toutes les fonctionnalités de la plateforme. 
+
+***NB:*** Il suffit de cliquer pour être redirigé vers le guide d'utilisation concerné
+
+ - [L'accueil](https://github.com/jeanmichelly/event_alert/wiki/L'accueil)
+ - [Organisateur](https://github.com/jeanmichelly/event_alert/wiki/Organisateur)
+ - [Citoyen](https://github.com/jeanmichelly/event_alert/wiki/Citoyen)
+ - [Admin](https://github.com/jeanmichelly/event_alert/wiki/Admin)
+ - [Messagerie interne](https://github.com/jeanmichelly/event_alert/wiki/Messagerie-interne)
