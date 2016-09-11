@@ -4,3 +4,4 @@
  - [Organisateur](https://github.com/jeanmichelly/event_alert/wiki/Organisateur)
  - [Citoyen](https://github.com/jeanmichelly/event_alert/wiki/Citoyen)
  - [Admin](https://github.com/jeanmichelly/event_alert/wiki/Admin)
+ - [Messagerie interne](https://github.com/jeanmichelly/event_alert/wiki/Messagerie-interne)
