@@ -2,6 +2,10 @@
 
 ***
 
+[Guide d'installation](https://github.com/jeanmichelly/event_alert/wiki#ii-guide-dinstallation)
+
+***
+
 [Guide d'utilisation](https://github.com/jeanmichelly/event_alert/wiki#iii-guide-dutilisation)
  - [L'accueil](https://github.com/jeanmichelly/event_alert/wiki/L'accueil)
  - [Organisateur](https://github.com/jeanmichelly/event_alert/wiki/Organisateur)
