@@ -2,7 +2,7 @@
 
 ***
 
-[Guide d'utilisation]()
+[Guide d'utilisation](https://github.com/jeanmichelly/event_alert/wiki#iii-guide-dutilisation)
  - [L'accueil](https://github.com/jeanmichelly/event_alert/wiki/L'accueil)
  - [Organisateur](https://github.com/jeanmichelly/event_alert/wiki/Organisateur)
  - [Citoyen](https://github.com/jeanmichelly/event_alert/wiki/Citoyen)
