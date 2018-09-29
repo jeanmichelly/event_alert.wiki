@@ -15,7 +15,7 @@ En cliquant sur l’icône à côté de « Export specific events ». Une fen�
 Pour pouvoir exporter les données, il suffit de cliquer sur le bouton en dessous de « Export specific events ».
 
 ### Exporter par paramètres
-![Export par paramètre](http://image.noelshack.com/fichiers/2018/39/6/1538238684-export-params.png)
+![Export par paramètre](http://image.noelshack.com/fichiers/2018/39/6/1538239149-export-params.png)
 
 En cliquant sur l’icône à côté de « Export events filtered ». Une fenêtre s’affiche et me permet de filtrer les événements par statut, filtrer les alertes correspondant à ces événements par période et par types d’alerte. On peut inclure la fonctionnalité "Exporter par événement" en cochant simplement la case à cocher. Pour pouvoir exporter les données, il suffit de cliquer sur le bouton en dessous de « Export events filtered ».
 
