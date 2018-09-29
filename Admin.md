@@ -9,7 +9,7 @@ Il peut visualiser les incidents sur une carte. Cette carte regroupe les markers
 Lorsque l’on clique sur ce cluster, un zoom est fait.
 
 ### Exporter par événement
-![Export par événement](http://image.noelshack.com/fichiers/2018/39/6/1538238659-export-events.png)
+![Export par événement](http://image.noelshack.com/fichiers/2018/39/6/1538239097-export-events.png)
 
 En cliquant sur l’icône à côté de « Export specific events ». Une fenêtre s’affiche et permet de visualiser la liste des événements. L’admin peux cocher les événements dont il veut exporter dans des fichiers Excel avec les alertes associées à ces événements. Il a également la possibilité de filtrer par titre, description, date de début/fin et lieu. Sur l’exemple ci-dessus j’ai cliqué sur le bouton « Filter » et des champs dynamiques ont été générés pour pouvoir filtrer par champs.
 Pour pouvoir exporter les données, il suffit de cliquer sur le bouton en dessous de « Export specific events ».
