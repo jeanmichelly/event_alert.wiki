@@ -5,8 +5,8 @@ EventAlert
 EventAlert est une application web de reporting. L’objectif est de centraliser les problèmes survenus lors d’événements, d’avoir de l’information en temps réel afin de réagir ou de répondre aux besoins des participants et d’exploiter ces données pour améliorer les événements. Développé en Node.js [Node.js](https://nodejs.org/en/), il permet d'apporter en plus une multitude de fonctionnalités.
 
 ### Fonctionnalités de l'application : Diagramme des cas d'utilisation
-![](http://img15.hostingpics.net/pics/427139Dcu.png)
-![](http://img15.hostingpics.net/pics/971831Dcunotification.png)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538237093-usecase.png)
+![](http://image.noelshack.com/fichiers/2018/39/6/1538237109-usecase2.png)
 
 ### Contexte du projet
 Lors de grandes manifestations, marathons, concerts, matchs, etc.., les organisateurs ont souvent des problèmes qui se passent lors de leurs événements sans forcément le savoir. Les participants n’ont pas toujours la possibilité de donner leurs avis ou d’alerter un incident.
