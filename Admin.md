@@ -24,7 +24,7 @@ En cliquant sur l’icône à côté de « Export events filtered ». Une fen�
 
 Lorsqu'un export est exécuté, un dossier compressé est téléchargé. Le nom de ce dossier est la date et l’heure formatés de l’export et avec comme préfixe « export- ». Le dossier contient la liste des événements, des notifications, des utilisateurs et des alertes.
 
-![Export 2](http://image.noelshack.com/fichiers/2018/39/6/1538238732-export2.png)
+![Export 2](http://image.noelshack.com/fichiers/2018/39/6/1538239183-export2.png)
 L’admin peut accéder aux alertes correspondant à un événement. Il accède à un fichier contenant la liste des alertes de l’événement en question. Le nom de ce fichier est nommé selon l’identifiant de l’événement et le titre de l’événement.
 
 ### Statistiques sur le nombre d’alertes par événement
